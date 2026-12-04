@@ -152,35 +152,35 @@ tecnostock/
 
 | ID | Req. | Caso | Pasos / datos | Resultado esperado | Resultado obtenido | Evidencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| CP01 | RF01 | Login correcto | admin@tecnostock.cl / admin123 | Entra a la página de inicio | ☐ Aprobó ☐ Falló | captura |
-| CP02 | RF01 | Clave incorrecta | Correo correcto, clave errónea | Mensaje "Correo o clave incorrectos" | ☐ Aprobó ☐ Falló | captura |
-| CP03 | RF01 | Campos vacíos | Enviar el formulario vacío | Aviso de que faltan datos, sin recargar | ☐ Aprobó ☐ Falló | captura |
-| CP04 | RF01 | Acceso sin sesión | Abrir `inicio.php` sin iniciar sesión | Redirige al login | ☐ Aprobó ☐ Falló | captura |
-| CP05 | RF01 | Cerrar sesión | Botón "Cerrar sesión" y luego abrir `productos.php` | Vuelve al login | ☐ Aprobó ☐ Falló | captura |
-| CP06 | RF01 | Ver/ocultar clave | Presionar el ojo en el login | La clave se muestra y se oculta | ☐ Aprobó ☐ Falló | captura |
-| CP07 | RF03 | Listado | Entrar a Productos | Se ven los productos con categoría, precio y stock | ☐ Aprobó ☐ Falló | captura |
-| CP08 | RF04 | Buscar por nombre | Buscar `mouse` | Solo aparece el mouse | ☐ Aprobó ☐ Falló | captura |
-| CP09 | RF04 | Buscar por código | Buscar `AUD-001` | Solo aparecen los audífonos | ☐ Aprobó ☐ Falló | captura |
-| CP10 | RF04 | Buscar por categoría | Buscar `cables` | Solo aparece el cable USB-C | ☐ Aprobó ☐ Falló | captura |
-| CP11 | RF04 | Búsqueda sin resultados | Buscar `zzz` | Mensaje "No se encontraron productos" | ☐ Aprobó ☐ Falló | captura |
-| CP12 | RF02 | Crear producto válido | Código TEC-001, nombre, categoría, precio 5000, stock 10, mínimo 2 | Aparece en el listado con mensaje de éxito | ☐ Aprobó ☐ Falló | captura |
-| CP13 | RN01 | Código duplicado | Crear otro producto con código AUD-001 | Rechaza: "Ya existe un producto con ese código" | ☐ Aprobó ☐ Falló | captura |
-| CP14 | RN02 | Precio negativo | Precio -100 | Rechaza con mensaje, no guarda | ☐ Aprobó ☐ Falló | captura |
-| CP15 | RF02 | Campos obligatorios vacíos | Dejar nombre vacío | Rechaza con mensaje, no guarda | ☐ Aprobó ☐ Falló | captura |
-| CP16 | RN02 | Stock negativo | Stock actual -5 | Rechaza con mensaje, no guarda | ☐ Aprobó ☐ Falló | captura |
-| CP17 | RF05 | Editar precio | Cambiar el precio del mouse de 8990 a 9990 | El listado muestra el nuevo precio | ☐ Aprobó ☐ Falló | captura |
-| CP18 | RF05 | Código no editable | Abrir la edición de un producto | El campo código está bloqueado | ☐ Aprobó ☐ Falló | captura |
-| CP19 | RF06 | Desactivar | Desactivar el producto TEC-001 | Fila gris "Desactivado"; en la base `estado = 0` y el registro sigue existiendo | ☐ Aprobó ☐ Falló | captura |
-| CP20 | RF06 | Producto desactivado en movimientos | Abrir la lista de productos en Movimientos | El producto desactivado no aparece | ☐ Aprobó ☐ Falló | captura |
-| CP21 | RF07 | Entrada válida | Entrada de 5 unidades del mouse | Stock sube de 12 a 17; queda en el historial | ☐ Aprobó ☐ Falló | captura |
-| CP22 | RF07 | Salida válida | Salida de 3 unidades del mouse | Stock baja de 17 a 14; queda en el historial | ☐ Aprobó ☐ Falló | captura |
-| CP23 | RN04 | Salida mayor al stock | Salida de 500 unidades | Rechaza con "Stock insuficiente"; el stock no cambia | ☐ Aprobó ☐ Falló | captura |
-| CP24 | RN02 | Cantidad cero | Cantidad 0 | Rechaza con mensaje, no guarda | ☐ Aprobó ☐ Falló | captura |
-| CP25 | RN02 | Cantidad negativa | Cantidad -4 | Rechaza con mensaje, no guarda | ☐ Aprobó ☐ Falló | captura |
-| CP26 | RF08 | Alerta de stock bajo | Entrar a Inicio y a Productos con el cable USB-C en 3 (mínimo 10) | Aviso amarillo, fila amarilla y etiqueta "Stock bajo" | ☐ Aprobó ☐ Falló | captura |
-| CP27 | RF08 | Alerta desaparece | Entrada de 20 unidades del cable | Sin etiqueta ni aviso para ese producto | ☐ Aprobó ☐ Falló | captura |
-| CP28 | RF08 | Borde: stock igual al mínimo | Dejar un producto con stock igual a su mínimo | No muestra alerta (la regla es "menor que") | ☐ Aprobó ☐ Falló | captura |
-| CP29 | RN03 | Datos del movimiento | Revisar la tabla `movimiento` en phpMyAdmin | Cada fila tiene fecha, tipo, cantidad, producto y usuario | ☐ Aprobó ☐ Falló | captura |
+| CP01 | RF01 | Login correcto | admin@tecnostock.cl / admin123 | Entra a la página de inicio | Aprobó | [CP01](evidencias/CP01.png) |
+| CP02 | RF01 | Clave incorrecta | Correo correcto, clave errónea | Mensaje "Correo o clave incorrectos" | Aprobó | [CP02](evidencias/CP02.png) |
+| CP03 | RF01 | Campos vacíos | Enviar el formulario vacío | Aviso de que faltan datos, sin recargar | Aprobó | [CP03](evidencias/CP03.png) |
+| CP04 | RF01 | Acceso sin sesión | Abrir `inicio.php` sin iniciar sesión | Redirige al login | Aprobó | [CP04](evidencias/CP04.png) |
+| CP05 | RF01 | Cerrar sesión | Botón "Cerrar sesión" y luego abrir `productos.php` | Vuelve al login | Aprobó | [CP05](evidencias/CP05.png) |
+| CP06 | RF01 | Ver/ocultar clave | Presionar el ojo en el login | La clave se muestra y se oculta | Aprobó | [CP06](evidencias/CP06.png) |
+| CP07 | RF03 | Listado | Entrar a Productos | Se ven los productos con categoría, precio y stock | Aprobó | [CP07](evidencias/CP07.png) |
+| CP08 | RF04 | Buscar por nombre | Buscar `mouse` | Solo aparece el mouse | Aprobó | [CP08](evidencias/CP08.png) |
+| CP09 | RF04 | Buscar por código | Buscar `AUD-001` | Solo aparecen los audífonos | Aprobó | [CP09](evidencias/CP09.png) |
+| CP10 | RF04 | Buscar por categoría | Buscar `cables` | Solo aparece el cable USB-C | Aprobó | [CP10](evidencias/CP10.png) |
+| CP11 | RF04 | Búsqueda sin resultados | Buscar `zzz` | Mensaje "No se encontraron productos" | Aprobó | [CP11](evidencias/CP11.png) |
+| CP12 | RF02 | Crear producto válido | Código TEC-001, nombre, categoría, precio 5000, stock 10, mínimo 2 | Aparece en el listado con mensaje de éxito | Aprobó | [CP12](evidencias/CP12.png) |
+| CP13 | RN01 | Código duplicado | Crear otro producto con código AUD-001 | Rechaza: "Ya existe un producto con ese código" | Aprobó | [CP13](evidencias/CP13.png) |
+| CP14 | RN02 | Precio negativo | Precio -100 | Rechaza con mensaje, no guarda | Aprobó | [CP14](evidencias/CP14.png) |
+| CP15 | RF02 | Campos obligatorios vacíos | Dejar nombre vacío | Rechaza con mensaje, no guarda | Aprobó | [CP15](evidencias/CP15.png) |
+| CP16 | RN02 | Stock negativo | Stock actual -5 | Rechaza con mensaje, no guarda | Aprobó | [CP16](evidencias/CP16.png) |
+| CP17 | RF05 | Editar precio | Cambiar el precio del mouse de 8990 a 9990 | El listado muestra el nuevo precio | Aprobó | [CP17](evidencias/CP17.png) |
+| CP18 | RF05 | Código no editable | Abrir la edición de un producto | El campo código está bloqueado | Aprobó | [CP18](evidencias/CP18.png) |
+| CP19 | RF06 | Desactivar | Desactivar el producto TEC-001 | Fila gris "Desactivado"; en la base `estado = 0` y el registro sigue existiendo | Aprobó | [CP19](evidencias/CP19.png) |
+| CP20 | RF06 | Producto desactivado en movimientos | Abrir la lista de productos en Movimientos | El producto desactivado no aparece | Aprobó | [CP20](evidencias/CP20.png) |
+| CP21 | RF07 | Entrada válida | Entrada de 5 unidades del mouse | Stock sube de 12 a 17; queda en el historial | Aprobó | [CP21](evidencias/CP21.png) |
+| CP22 | RF07 | Salida válida | Salida de 3 unidades del mouse | Stock baja de 17 a 14; queda en el historial | Aprobó | [CP22](evidencias/CP22.png) |
+| CP23 | RN04 | Salida mayor al stock | Salida de 500 unidades | Rechaza con "Stock insuficiente"; el stock no cambia | Aprobó | [CP23](evidencias/CP23.png) |
+| CP24 | RN02 | Cantidad cero | Cantidad 0 | Rechaza con mensaje, no guarda | Aprobó | [CP24](evidencias/CP24.png) |
+| CP25 | RN02 | Cantidad negativa | Cantidad -4 | Rechaza con mensaje, no guarda | Aprobó | [CP25](evidencias/CP25.png) |
+| CP26 | RF08 | Alerta de stock bajo | Entrar a Inicio y a Productos con el cable USB-C en 3 (mínimo 10) | Aviso amarillo, fila amarilla y etiqueta "Stock bajo" | Aprobó | [CP26](evidencias/CP26.png) |
+| CP27 | RF08 | Alerta desaparece | Entrada de 20 unidades del cable | Sin etiqueta ni aviso para ese producto | Aprobó | [CP27](evidencias/CP27.png) |
+| CP28 | RF08 | Borde: stock igual al mínimo | Dejar un producto con stock igual a su mínimo | No muestra alerta (la regla es "menor que") | Aprobó | [CP28](evidencias/CP28.png) |
+| CP29 | RN03 | Datos del movimiento | Revisar la tabla `movimiento` en phpMyAdmin | Cada fila tiene fecha, tipo, cantidad, producto y usuario | Aprobó | [CP29](evidencias/CP29.png) |
 
 ---
 
