@@ -1,5 +1,7 @@
 # TecnoStock – Sistema de inventario
 
+**Video explicativo** [Ver video](https://www.youtube.com/watch?v=PC7qHioTTI0)
+
 Proyecto del Taller de Sistemas de Información (Caso 1). Aplicación web para gestionar el catálogo de productos y los movimientos de inventario (entradas y salidas) de TecnoStock, un emprendimiento que vende accesorios tecnológicos.
 
 **Estudiante:** Matías Javier Ramírez Osorio · **Sección:** 413 · **Docente:** VICTOR HEUGHES ESCOBAR JERIA
